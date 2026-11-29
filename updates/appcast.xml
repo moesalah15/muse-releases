@@ -3,6 +3,25 @@
     <channel>
         <title>Muse</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Sun, 29 Nov 2026 16:21:17 +0300</pubDate>
+            <link>https://github.com/moesalah15/muse-releases</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Muse 1.0.1</h3>
+<ul>
+<li>New app icon</li>
+<li>أيقونة جديدة للتطبيق</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse-1.0.1.zip" length="2806196" type="application/octet-stream" sparkle:edSignature="UOUf1AzFNGvm+jYw1GcztE/s1TKR/2A8H7Yxl5bPau58mhJJGwxc4jnWk9FO41POM0i7bS/19uGiEWgZ5eBuCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse2-1.delta" sparkle:deltaFrom="1" length="37458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RAhPO/pmYptXKx7Tyel8VtLxCPN98bYGubYasMG6rK3CZiFAsZCwW62mynuldmHjtekaCc4PhqvJJFnXcCTrDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Sun, 29 Nov 2026 15:56:53 +0300</pubDate>
             <link>https://github.com/moesalah15/muse-releases</link>
