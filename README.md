@@ -14,6 +14,14 @@ card that stays on top, with desktop widgets.
 Updates install themselves: when a new version is out, Muse shows what's new with an **Install Update** button.
 You can also check any time from **Muse → Check for Updates…**
 
+## Windows
+
+**[Download Muse for Windows](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (Windows 10 or 11, 64-bit)
+
+1. Unzip it and run **Muse.exe** (keep **WebView2Loader.dll** in the same folder).
+2. The first time, Windows SmartScreen may warn about an unknown app: **More info → Run anyway**.
+3. Play something in Spotify or Apple Music. The tray icon next to the clock shows or hides the card.
+
 ---
 
 ## تحميل Muse
@@ -26,3 +34,11 @@ You can also check any time from **Muse → Check for Updates…**
 
 التحديثات تُثبَّت تلقائياً: عند صدور نسخة جديدة يعرض Muse ما الجديد مع زر **Install Update**،
 ويمكنك التحقق في أي وقت من **Muse ← Check for Updates…**
+
+## ويندوز
+
+**[حمّل Muse لويندوز](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (ويندوز 10 أو 11، 64-bit)
+
+1. فك الضغط وشغّل **Muse.exe** (اترك **WebView2Loader.dll** في نفس المجلد).
+2. أول مرة قد يظهر تحذير SmartScreen: **More info ← Run anyway**.
+3. شغّل أغنية في Spotify أو Apple Music. أيقونة Muse بجانب الساعة تُظهر البطاقة وتخفيها.
