@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "Cover only: the title and lyrics no longer show over the cover.",
-  "pub_date": "2026-11-30T12:06:26.792Z",
+  "version": "1.2.0",
+  "notes": "Click the song title or the artist to open them in Spotify or Apple Music. Smooth switch to cover only, and every motion at 120 frames a second. New app icon, right-click to copy the lyrics, and a steadier window.",
+  "pub_date": "2026-11-30T17:03:25.148Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVllelc3amlRdFZVZVNMTWhQSWs0Q0JDTk5jUjl3b0tNaDh6bjRFandZR1htSXlsOVZTS1FqNElZTkxFaHBIeEUxSXBBeWUzTTBmK0FBZW03QlkvYkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwMzgwCWZpbGU6TXVzZV8xLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEKckoyblNHUXZCc2JTMDlycWtaczU2eWRXOFg4blZ6YVBybEFNV3d2aTVZNkFZcFJCdmY2UGVUZVRldmF1Tk1yUlRxMGdmV1YraGNjTXdmUXYxNlk3QWc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.1.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVlLVWcvbWZtbjZZNnZhbFhvRHdLdk1IZFhJdGNKZW0zUFlEdTZaZHhhOTRObGdRVVdEWE1HUkZXNWxKaExScXdmeE5mbDV1bUNjZk50U2tkNlZOV3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MTk0CWZpbGU6TXVzZV8xLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjAKWThLcE5ZNlJtMWFNNVlPNVJBYWcvK2lDSk5YN0YwbXZvRmY5Y2g2c2xKeVpLVVpvZ1RQSVBPdm9Cd1NDUys1QWM2NVBLVlJ0dlNVWWVuM3JpK0pHQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.2.0-setup.exe"
     }
   }
 }
