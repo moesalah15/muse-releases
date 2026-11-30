@@ -1,6 +1,6 @@
 # Muse
 
-A mini player for Spotify and Apple Music on the Mac: the song, its cover and synced lyrics in a small
+A mini player for Spotify and Apple Music on the Mac and Windows: the song, its cover and synced lyrics in a small
 card that stays on top, with desktop widgets.
 
 ## Download
@@ -18,9 +18,11 @@ You can also check any time from **Muse → Check for Updates…**
 
 **[Download Muse for Windows](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (Windows 10 or 11, 64-bit)
 
-1. Unzip it and run **Muse.exe** (keep **WebView2Loader.dll** in the same folder).
+1. Unzip it and run **Muse.exe** (keep it anywhere you like).
 2. The first time, Windows SmartScreen may warn about an unknown app: **More info → Run anyway**.
 3. Play something in Spotify or Apple Music. The tray icon next to the clock shows or hides the card.
+
+The Windows version doesn't update itself yet: download it again from this link for a new version.
 
 ---
 
@@ -39,6 +41,8 @@ You can also check any time from **Muse → Check for Updates…**
 
 **[حمّل Muse لويندوز](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (ويندوز 10 أو 11، 64-bit)
 
-1. فك الضغط وشغّل **Muse.exe** (اترك **WebView2Loader.dll** في نفس المجلد).
+1. فك الضغط وشغّل **Muse.exe** (ضعه في أي مكان تريده).
 2. أول مرة قد يظهر تحذير SmartScreen: **More info ← Run anyway**.
 3. شغّل أغنية في Spotify أو Apple Music. أيقونة Muse بجانب الساعة تُظهر البطاقة وتخفيها.
+
+نسخة ويندوز لا تتحدث تلقائياً بعد: للحصول على نسخة جديدة حمّلها من الرابط نفسه.
