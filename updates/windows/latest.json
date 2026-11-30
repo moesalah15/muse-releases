@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "First release of Muse for Windows, with automatic updates.",
+  "pub_date": "2026-11-30T01:04:57.400Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVZBenpJeWFVdmthb1ZwUnQ3YTNrTzZwY2dlZDd5cSthaWo5dm5ETW5GSkdlclJDUWRPb2FLRkxOOFF6Y2FmZHZjOEdyckJwMlB0UC9maEcvVzY5M2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNjkyCWZpbGU6TXVzZV8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKa1hDV1J3OHBVd3A2OXdtYnRjdkJmaHl4ZTk5VHpRZFU1d1lPbnJQRnE5cXRPQ2lLRnBtcGl6emM1RWJadkY0Q2pLZ3l6S0RvOGpzVTZVaWROU2NwQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.0.0-setup.exe"
+    }
+  }
+}
