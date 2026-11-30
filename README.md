@@ -16,13 +16,14 @@ You can also check any time from **Muse → Check for Updates…**
 
 ## Windows
 
-**[Download Muse for Windows](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (Windows 10 or 11, 64-bit)
+**[Download Muse for Windows](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
 
-1. Unzip it and run **Muse.exe** (keep it anywhere you like).
+1. Run **Muse-Windows-Setup.exe** to install Muse (no admin rights needed).
 2. The first time, Windows SmartScreen may warn about an unknown app: **More info → Run anyway**.
 3. Play something in Spotify or Apple Music. The tray icon next to the clock shows or hides the card.
 
-The Windows version doesn't update itself yet: download it again from this link for a new version.
+Updates install themselves: when a new version is out, Muse shows what's new with an **Install Update** button.
+You can also check any time from the tray icon's **Check for Updates…**
 
 ---
 
@@ -39,10 +40,11 @@ The Windows version doesn't update itself yet: download it again from this link 
 
 ## ويندوز
 
-**[حمّل Muse لويندوز](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows.zip)** (ويندوز 10 أو 11، 64-bit)
+**[حمّل Muse لويندوز](https://github.com/moesalah15/muse-releases/raw/main/Muse-Windows-Setup.exe)** (ويندوز 10 أو 11، 64-bit)
 
-1. فك الضغط وشغّل **Muse.exe** (ضعه في أي مكان تريده).
+1. شغّل **Muse-Windows-Setup.exe** لتثبيت Muse (لا يحتاج صلاحيات المدير).
 2. أول مرة قد يظهر تحذير SmartScreen: **More info ← Run anyway**.
 3. شغّل أغنية في Spotify أو Apple Music. أيقونة Muse بجانب الساعة تُظهر البطاقة وتخفيها.
 
-نسخة ويندوز لا تتحدث تلقائياً بعد: للحصول على نسخة جديدة حمّلها من الرابط نفسه.
+التحديثات تُثبَّت تلقائياً: عند صدور نسخة جديدة يعرض Muse ما الجديد مع زر **Install Update**،
+ويمكنك التحقق في أي وقت من أيقونة Muse بجانب الساعة ← **Check for Updates…**
