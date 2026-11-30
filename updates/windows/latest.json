@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "First release of Muse for Windows, with automatic updates.",
-  "pub_date": "2026-11-30T01:04:57.400Z",
+  "version": "1.1.0",
+  "notes": "Muse 1.1.0: the public release. Windows now matches the Mac.",
+  "pub_date": "2026-11-30T11:46:28.772Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVZBenpJeWFVdmthb1ZwUnQ3YTNrTzZwY2dlZDd5cSthaWo5dm5ETW5GSkdlclJDUWRPb2FLRkxOOFF6Y2FmZHZjOEdyckJwMlB0UC9maEcvVzY5M2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNjkyCWZpbGU6TXVzZV8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKa1hDV1J3OHBVd3A2OXdtYnRjdkJmaHl4ZTk5VHpRZFU1d1lPbnJQRnE5cXRPQ2lLRnBtcGl6emM1RWJadkY0Q2pLZ3l6S0RvOGpzVTZVaWROU2NwQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.0.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVJKeERpUEd1UnhvTUZtQjBiN1k1VFVRVW54YnRNMDlxdS9DMmUvb0hneTdmcHFVeE92TUtLWXBWY0dPYnZoNkYvd09SLzdweUI3YklDaXhOaWk4b0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM5MTg0CWZpbGU6TXVzZV8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKajJ4cHc2V2JUWjZQNGt2YzVocXhSbjg3VlpSSzVVODRGYVVGazFidS9iY0I4YXdnUUN6NHNTdnRYdENXTk5veGcxT0t6bWROMGwya0dlbTJhZWhDRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.1.0-setup.exe"
     }
   }
 }
