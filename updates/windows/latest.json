@@ -1,11 +1,11 @@
 {
-  "version": "1.3.1",
-  "notes": "Closing Muse now breaks it into a swarm of tiny pixels that flies out to the edges of the screen, while the small cover appears in the corner. Click the small cover and the pixels fly back in from the edges to form Muse where it was.",
-  "pub_date": "2026-12-01T09:12:15.066Z",
+  "version": "1.3.2",
+  "notes": "Closing Muse now breaks it apart from its edges in, with the middle going last. When Muse comes back, it forms from the middle out to its edges.",
+  "pub_date": "2026-12-01T10:10:31.945Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWR2VmdXcXpjNk9ZdkJJaUUrRWZEU0NaVExKdi80RHNLRXJtUjJTUkdleTdmNTlGY2FpaGtCNFc4RGIralYveCt3c3BXQVN2NVBxWXlzNFNteS9BU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2MzI4CWZpbGU6TXVzZV8xLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjEKYkFBK3dFK25ETU9MWFJwYWkrUVJBV2tNMG5hSTZicW53dEwyeWJNWjFmRWgzOThwRHlDUVVDSXBsNmRzY1VydlMxNzN1OWQrdXVvT3FabFpaaWw2QWc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVNudUZBRkhKTUNrcnBveldPOEVvRFRWZjRSZVJaN2djdXVWZEgyQmFPcFdJMEVxVkdWeXRTU3FqdFdiNjVnN21xVzFTZnh6S2RIcGpBSkh4NitOcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5ODI0CWZpbGU6TXVzZV8xLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjIKTXFBSjJhK3pEMXBGVXoxRlFiRWZtYk5ta0s4eE5jRElQbkRsSmxUQVdiWUhqYncvODBqRGNMN0RMM0lrd3RwU09oTzlDcFpleDgyYU1YNHFrUjdXQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.2-setup.exe"
     }
   }
 }
