@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "notes": "The close button now tucks Muse into a small cover in the corner of the screen; click it to bring Muse back. Muse breaks apart into pixels as it goes to the corner and forms again when it comes back. Point at the small cover to see it come alive.",
-  "pub_date": "2026-12-01T08:10:56.053Z",
+  "version": "1.3.1",
+  "notes": "Closing Muse now breaks it into a swarm of tiny pixels that flies out to the edges of the screen, while the small cover appears in the corner. Click the small cover and the pixels fly back in from the edges to form Muse where it was.",
+  "pub_date": "2026-12-01T09:12:15.066Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWRicG9Kblo3b2U1SVIzaWV2T2FQRmRuWEVhbDR1eGpocWdWWTN2QU5IL3NCYzEwZXBwNG8xWGs3dUxET3VodDZZRDBJbmxNZE5oK2lIcFQ5NkZDOXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEyNjUwCWZpbGU6TXVzZV8xLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjAKaFV6dFN1UUFLemZhZUVpS2RQRmxBOGhidWtBUlBlK0orbUpab2hSRDVScXJRMytpa0IrZ3ZkZVFTNWJNRkxORnRtSjVYeVU0R3lrN1N4VUNzejBsQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWR2VmdXcXpjNk9ZdkJJaUUrRWZEU0NaVExKdi80RHNLRXJtUjJTUkdleTdmNTlGY2FpaGtCNFc4RGIralYveCt3c3BXQVN2NVBxWXlzNFNteS9BU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2MzI4CWZpbGU6TXVzZV8xLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjEKYkFBK3dFK25ETU9MWFJwYWkrUVJBV2tNMG5hSTZicW53dEwyeWJNWjFmRWgzOThwRHlDUVVDSXBsNmRzY1VydlMxNzN1OWQrdXVvT3FabFpaaWw2QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.1-setup.exe"
     }
   }
 }
