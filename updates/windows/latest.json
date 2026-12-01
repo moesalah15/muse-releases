@@ -1,11 +1,11 @@
 {
-  "version": "1.3.3",
-  "notes": "The two lyrics buttons now share one capsule, and every bar button has a thin ring. The bar buttons sit above the window's shadow. Bar menus no longer cover the buttons when Muse is near the edge of the screen.",
-  "pub_date": "2026-12-01T13:22:18.376Z",
+  "version": "1.3.4",
+  "notes": "The bar buttons move smoothly, without any shaking, and rise above the window's shadow as they come out. The Sync button is bigger, and can be clicked as soon as it appears. The bar no longer gets in the way of clicks at the bottom of the card. Menus never cover the bar buttons, wherever Muse is on the screen.",
+  "pub_date": "2026-12-01T13:51:17.439Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVNtajBaNzkrVW9lUXR1UEMvUjlKL0g0U3N4UTZ4dklrSUNZQ2J2VWpvY1ZhN0JRcWwvL1pMMUd3VHh4MGpINGN2ZUVkOWxEVjRvZ1VrV3ZZVzI2UmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMzMxCWZpbGU6TXVzZV8xLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjMKTUM2WGk5cU1SV0dvd0lmaFk3SzNtNlVBSlNwSU0vamV2SXFZUENwSUhwS3dTM3JEUk9jMWcrTnVFTzBaMndmY3VsVDF0SmRlQkJoUUQySEdidFNPQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWE2MGxuVzg4NGU0UFVza0JYK1grQWZjSHZCNTZyVEhLa2p0UTlaVEVHTUVhRGF0MDlVNGRGZENZMGRNZGZrblo3bDk4MjlmcFZaRk1mK1c5MEVpT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMzMDcwCWZpbGU6TXVzZV8xLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjQKZG1OcXRZRkg2OTk0QlFWQ1FuMnZHZUU0bXNlb205bU5XTFgxYkhoakdmcVlJaFp3ZlBva0VYR2RUaXVWNmRrYVd1MnBjczhtZ2pCdXNKdGRxZTVPRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.4-setup.exe"
     }
   }
 }
