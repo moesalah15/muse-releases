@@ -14,8 +14,6 @@
 <ul>
 <li>Closing Muse now breaks it into a swarm of tiny pixels that flies out to the edges of the screen, while the small cover appears in the corner</li>
 <li>Click the small cover and the pixels fly back in from the edges to form Muse where it was</li>
-<li>يتفكك Muse عند الإغلاق إلى سرب من البكسلات الصغيرة يتطاير نحو حواف الشاشة، ويظهر الغلاف الصغير في الزاوية</li>
-<li>اضغط على الغلاف الصغير لتعود البكسلات من الحواف وتكوّن Muse في مكانه</li>
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse-1.3.1.zip" length="2883576" type="application/octet-stream" sparkle:edSignature="UjAymCBssjMmQ1PV1NrMILv+c6pmXUMa4H0c+VP/OzpsoBbR6oLzvGqT9+K9n1a9K6ZP4RoyUruCUYhc8riJAA=="/>
