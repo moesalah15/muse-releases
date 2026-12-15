@@ -1,11 +1,11 @@
 {
-  "version": "1.3.4",
-  "notes": "The bar buttons move smoothly, without any shaking, and rise above the window's shadow as they come out. The Sync button is bigger, and can be clicked as soon as it appears. The bar no longer gets in the way of clicks at the bottom of the card. Menus never cover the bar buttons, wherever Muse is on the screen.",
-  "pub_date": "2026-12-01T13:51:17.439Z",
+  "version": "1.3.6",
+  "notes": "Much smoother on Windows. The card no longer jumps or flashes when it changes size or layout, shows the lyrics or goes to cover only. Dragging it is smooth, keeps it on screen and can take it to another display. The close effect starts the moment you click. While a song plays the card does far less work, so every motion stays fluid. Each song shows its own cover, the card no longer flickers between songs, and lyrics load again by themselves after a lost connection. Also fixed: dragging with a left-handed mouse, and the card's place after a display, scale or taskbar change.",
+  "pub_date": "2026-12-05T18:35:34.908Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWE2MGxuVzg4NGU0UFVza0JYK1grQWZjSHZCNTZyVEhLa2p0UTlaVEVHTUVhRGF0MDlVNGRGZENZMGRNZGZrblo3bDk4MjlmcFZaRk1mK1c5MEVpT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMzMDcwCWZpbGU6TXVzZV8xLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjQKZG1OcXRZRkg2OTk0QlFWQ1FuMnZHZUU0bXNlb205bU5XTFgxYkhoakdmcVlJaFp3ZlBva0VYR2RUaXVWNmRrYVd1MnBjczhtZ2pCdXNKdGRxZTVPRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.4-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVJLeHVKd0tyWDk2NDJKZ0RIcTRXNWtwY1lGeEg5eXVSdXg2VUFQU1ZMdmxzRittNmQ5REowa3RadFIyWm45aG0zR2p2YXgrdm5yaHpBTGRoNjVsK0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk1NzI2CWZpbGU6TXVzZV8xLjMuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjYKZzI4TTZyb1FERDVtNXU3MGVjbGVDZjBtNFlLWlZEeXdMNUtKYXNMeXZTN1pySEsyYjRGYy95SG9UdlZiU2xtckxUbnE5NGVOZ0RJNVlGM1pRRU5VQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.3.6-setup.exe"
     }
   }
 }
