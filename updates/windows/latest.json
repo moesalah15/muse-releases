@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Notch Mode: Muse lives in the notch as a black island that opens under the pointer, with a playful bounce (on Windows, at the top of the screen). The equalizer dances to the music itself on Mac, in the colors of the cover. Much faster response to Spotify and Apple Music. Long titles scroll like the Dynamic Island. Muse always opens in the middle of the screen.",
-  "pub_date": "2026-12-15T09:35:42.467Z",
+  "version": "1.5.0",
+  "notes": "A welcome tour on first launch: the real player shows its themes, layouts, synced lyrics and notch mode while Give Life Back to Music plays. Smooth page changes in the tour, with Start Over to see it again. The player's thin edge stays the same while the card changes shape.",
+  "pub_date": "2026-12-15T20:59:42.014Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVpWZnFyY1dDYTJSZkl2cEJRamRWNXpJQURIaDdObmEwTnBPRU9yOE11bXRVVUFjand3S0labTBDYVJtVnJHM09uTHJiY3pjUEFCUmJnYjJnRXZ1TlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3MzMxCWZpbGU6TXVzZV8xLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjAKTWM3WFNGTEptUWFGYzlhUmloNE40d0VIdWpzS1c1anZYcW1TdTh3MmJudXZ6R2lpTWM3Y3Bpdkd0dWFnSjEyYmx2YW5xampGbFhNWTZBbUFrN0NCQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.4.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWNNK3RKdGlWaWYvbHJ0TUU0eUZiLy85Rkg2ZWUybmdzQWFJS0traCtqNm10TDA5RUdCb0U3YWVjQ0krMlBpaU5hOGFsM1ZKOW9ld3NXU1crbVhvVndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Mzc0CWZpbGU6TXVzZV8xLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjAKeDNkT2lsZ1ZaOVQyVTMrTnJ4cjFLMXViSjV5V0orT0hrU0UyYVl1bW9MVEF2d0RsQVA3NUt4WEo0bVpFTjZURWs1NTB1eW9CVWNRcklWTE9qdFJjQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.0-setup.exe"
     }
   }
 }
