@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "notes": "The welcome tour's second page moves faster between its layouts.",
-  "pub_date": "2026-12-16T22:35:15.406Z",
+  "version": "1.5.2",
+  "notes": "Last page of the welcome tour: Yes, I'm Ready or No, I'm Not. Clearer words on every page of the tour.",
+  "pub_date": "2026-12-16T23:49:58.285Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVhsRmQ0dlVlWmdQWlB3enNvL3Z3Umx4UWlJVVdPelUzbTh0eC9SWVBSRXU4OTVtUnVUYzg4aFpyWisxTVNYSmxnb0RNM1lMN3VleE1yTDhsRlVtOWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwNTA1CWZpbGU6TXVzZV8xLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjEKQUNtNWFDbE5UellKdE1qTjRFOWF6aWpvRFNEdUpRSnkrNDN5YkZKTnlkRnpJaDB1MnJtUkQvdU1qczRaZi9sc3R1Ykdhdy9WUTA1MmQwS3hXTFFRQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWRRdHdZSGI2MUgwTDJkaWt5L2ZIZ0J2RWlrNHVXbXdrVzhtMndSaUJKcTVDc1ZiM1VJd1BubWJZMUttdUVncm1LNWRKOE0zbWx5WU96Z0NGTjMwd0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY0OTg2CWZpbGU6TXVzZV8xLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjIKN0RwWU1IK0dtbzY2N3ppdmFxQ0NrallaWW85ZVNVZG92TUxmc0dIaEpOczQzczNkWlBacEdWbDhIK0x5Y1BJNW1ldklNUGRGWXpORVdjTkhRek9vQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.2-setup.exe"
     }
   }
 }
