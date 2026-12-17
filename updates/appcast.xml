@@ -3,6 +3,30 @@
     <channel>
         <title>Muse</title>
         <item>
+            <title>1.5.3</title>
+            <pubDate>Thu, 17 Dec 2026 03:57:10 +0300</pubDate>
+            <link>https://github.com/moesalah15/muse-releases</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Muse 1.5.3</h3>
+<ul>
+<li>New Permissions window: allow Spotify, Apple Music and System Audio with one click each</li>
+<li>New installer that shows how to open Muse the first time</li>
+<li>Smaller download</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse-1.5.3.zip" length="3160959" type="application/octet-stream" sparkle:edSignature="5kFwf+H5Ty/yOZsTjTHFMsAjafdAQa/zL10n0yzUJqmsQtSuNdmfAq+r4ruUZMV0icMcP2ntxs5umRcLQRsDDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse16-15.delta" sparkle:deltaFrom="15" length="211970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UFGCQm55Zdrx8Mp1KYMXCKgUB7SPVg6c3AfeYc2cN0TJwKzEmFGU55rTZnNAWVSJpzg6S9xoGMXhAVBRhUqjBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse16-14.delta" sparkle:deltaFrom="14" length="250202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z0RNUkrZM1YfurVmmoq2LyxuAIv0ATvbXr8nqifmmNoRsiNnXZMxLFr/9BgHeBfXufkHiJZOQ+pqzvakAqZaBQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse16-13.delta" sparkle:deltaFrom="13" length="249898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D1gaQI3SwKiSPA4bGa/49MO31haeNS3kz4rygwHLybax5Bah+9GjXqA2TAGemw+7khN0f6d4IClI8OFclVWJBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse16-12.delta" sparkle:deltaFrom="12" length="340946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J01ytid5kQS60GTZXuGBAmfDbbQ2inq5HIkRAvKImV2y7VPqrfdHYDjVLRDn2B6OLW78rN1NsBNWn4KB8j1mAQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse16-11.delta" sparkle:deltaFrom="11" length="439214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zpEewbQnjyH7dqH7NJx+ZswPF6P/meWO7IOgrJ3L0e6IcCQtsLiEfN0/45KSpdarX+RCQXnGdjwSanwJILgAAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Thu, 17 Dec 2026 02:43:49 +0300</pubDate>
             <link>https://github.com/moesalah15/muse-releases</link>
@@ -46,30 +70,6 @@
                 <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse14-11.delta" sparkle:deltaFrom="11" length="2669102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QoFvUPa3yoIc5iSd/Xc1hp8xPoCwTAN3pErzRRCNWKBsbCZ+ULaB1XOuVVhopzFMrsCWat4VNgLZusDG7QNXAw=="/>
                 <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse14-10.delta" sparkle:deltaFrom="10" length="2668326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lVBMsZuw6CHik/NksgqjFYZKyvh0LosyGzfTY0dBo5w8eSH5GEbKQiDQTsf6ouZCJaoGu+YDwU6Qg0bxWEMdDg=="/>
                 <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse14-9.delta" sparkle:deltaFrom="9" length="2674094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="esjFjWNg5dkx0lji/aLfkm5z7KXyJWhbnvBcAuBpDX+9jrUHwMBuBrXgzrPB3MBcUjqtZ9dDnaFQn/zuI155Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Tue, 15 Dec 2026 23:44:51 +0300</pubDate>
-            <link>https://github.com/moesalah15/muse-releases</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Muse 1.5.0</h3>
-<ul>
-<li>A welcome tour on first launch: the real player shows its themes, layouts, synced lyrics and notch mode while Give Life Back to Music plays</li>
-<li>Smooth page changes in the tour, with Start Over to see it again</li>
-<li>The player's thin edge stays the same while the card changes shape</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse-1.5.0.zip" length="5384409" type="application/octet-stream" sparkle:edSignature="wOO/3Dv2ElrrjJT2Jh3p3vBEkF9V8D9pVMRrBOtKAm1AO+gExB30+7weo+ddCj5WQ6q6jvVAaPecORteSG1HAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse13-12.delta" sparkle:deltaFrom="12" length="2543290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YR7iXN+yU+C85IaPNwyoNmy7qN2Pe0a7Dzqtnp0xZ3aHfwo+dTlrT0Lhp5lAX/DDgB3J7Sr2ihYGGPyCaWz8BA=="/>
-                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse13-11.delta" sparkle:deltaFrom="11" length="2669530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="okretKIYJ3LKqrjejj0C9UyAwbQWSEKWD5Qg8xIdRCYHrExk1KyJ8nIN+ahbdJtEASKtvYjH0p0Pg3Wu4GzzAw=="/>
-                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse13-10.delta" sparkle:deltaFrom="10" length="2668034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PwK9dCFduDLIjbI6T733JC8+9zGVi8O1U09rH6Jpi/9xEgZk8XtHj5uJIUaOJeW/F6dVQFJMasBbRNRxKcvOAQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse13-9.delta" sparkle:deltaFrom="9" length="2674126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PbKFzmMaMpSMYlcjrLlT9XehcutL/MZVozJPB0q19p20KcXDxSawZWAv5t1JXsWe3M63l1gUsa5tLWLDi9WUDw=="/>
-                <enclosure url="https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/Muse13-8.delta" sparkle:deltaFrom="8" length="2678394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BjC92fvC0ytfgThpfUHeB8JDtNryXB1lm1ka/BVWsSPd35vJNNvuIgl7bNxv6+vBzNZHbmCU09VwA3ZviMsQBw=="/>
             </sparkle:deltas>
         </item>
     </channel>

@@ -5,11 +5,13 @@ card that stays on top, with desktop widgets.
 
 ## Download
 
-**[Download Muse](https://github.com/moesalah15/muse-releases/raw/main/Muse.zip)** (macOS 13 or later, Apple silicon)
+**[Download Muse](https://github.com/moesalah15/muse-releases/raw/main/Muse.dmg)** (macOS 13 or later, Apple silicon)
 
-1. Unzip it and move **Muse.app** to your Applications folder.
-2. The first time, **right-click Muse.app → Open → Open** (it isn't from the App Store, so macOS asks once).
-3. Allow Muse to control Spotify / Music when macOS asks, so it can show what's playing.
+1. Open **Muse.dmg** and drag **Muse** into **Applications**.
+2. Open Muse. It isn't from the App Store, so the first time macOS stops it: click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**, then **Open**.
+   This is needed only once.
+4. Muse then shows what it needs (Spotify, Apple Music, System Audio): click **Allow** on each.
 
 Updates install themselves: when a new version is out, Muse shows what's new with an **Install Update** button.
 You can also check any time from **Muse → Check for Updates…**
@@ -29,11 +31,13 @@ You can also check any time from the tray icon's **Check for Updates…**
 
 ## تحميل Muse
 
-**[حمّل Muse](https://github.com/moesalah15/muse-releases/raw/main/Muse.zip)** (macOS 13 أو أحدث، أجهزة Apple silicon)
+**[حمّل Muse](https://github.com/moesalah15/muse-releases/raw/main/Muse.dmg)** (macOS 13 أو أحدث، أجهزة Apple silicon)
 
-1. فك الضغط وانقل **Muse.app** إلى مجلد التطبيقات.
-2. أول مرة: **كليك يمين على Muse.app ← Open ← Open** (لأنه ليس من App Store يسأل macOS مرة واحدة).
-3. اسمح لـ Muse بالتحكم في Spotify أو Music عندما يسأل macOS ليعرض ما يُشغَّل.
+1. افتح **Muse.dmg** واسحب **Muse** إلى **Applications**.
+2. افتح Muse. لأنه ليس من App Store، يوقفه macOS أول مرة: اضغط **Done**.
+3. افتح **System Settings ← Privacy & Security**، انزل للأسفل واضغط **Open Anyway** ثم **Open**.
+   هذا مرة واحدة فقط.
+4. بعدها يعرض Muse ما يحتاجه (Spotify و Apple Music و System Audio): اضغط **Allow** على كل واحد.
 
 التحديثات تُثبَّت تلقائياً: عند صدور نسخة جديدة يعرض Muse ما الجديد مع زر **Install Update**،
 ويمكنك التحقق في أي وقت من **Muse ← Check for Updates…**
