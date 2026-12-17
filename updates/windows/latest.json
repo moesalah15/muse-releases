@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "notes": "Last page of the welcome tour: Yes, I'm Ready or No, I'm Not. Clearer words on every page of the tour.",
-  "pub_date": "2026-12-16T23:49:58.285Z",
+  "version": "1.5.3",
+  "notes": "The welcome tour shows Give Life Back to Music with its cover and synced lyrics. Clearer words on the tour's pages.",
+  "pub_date": "2026-12-17T01:03:07.686Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaWRRdHdZSGI2MUgwTDJkaWt5L2ZIZ0J2RWlrNHVXbXdrVzhtMndSaUJKcTVDc1ZiM1VJd1BubWJZMUttdUVncm1LNWRKOE0zbWx5WU96Z0NGTjMwd0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY0OTg2CWZpbGU6TXVzZV8xLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjIKN0RwWU1IK0dtbzY2N3ppdmFxQ0NrallaWW85ZVNVZG92TUxmc0dIaEpOczQzczNkWlBacEdWbDhIK0x5Y1BJNW1ldklNUGRGWXpORVdjTkhRek9vQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVhNVEp1MGF0MXpxSzlRMWFSUXNLTTRVYWk1c2R1TUhFMW1Ca3RCQ1FVb2Y0eXZVdUlIMGNTOW9wRFB2RURVdUdVTFhSSElnbTFVN3RMUVBDa3F3cndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY5Mzc2CWZpbGU6TXVzZV8xLjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjMKdWlyV3hUTlZkMExSQURvZ280OHpodVZKdk5KUGJRdEJ3VW9aN0huNU9odjA4SVlHTklkQWd2OXBWN0I0STJUdFFtbGJSaWlOL3MyQVZwc3hiR2lIQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.3-setup.exe"
     }
   }
 }
