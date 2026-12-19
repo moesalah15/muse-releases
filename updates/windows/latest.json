@@ -1,11 +1,11 @@
 {
-  "version": "1.5.4",
-  "notes": "Welcome tour fixes: steadier song clock, and \"No, I'm Not\" starts the song over.",
-  "pub_date": "2026-12-18T18:55:03.521Z",
+  "version": "1.5.6",
+  "notes": "Notch mode: pausing no longer flickers between play and pause. Updates now install automatically; turn this off any time from the tray menu's Update Automatically.",
+  "pub_date": "2026-12-19T02:14:14.275Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVlCbXpEaHVpdjRzTHYzOHdIM3p6Mzg2YnlVMFZITlpWTVRlV2lBY0s5TGVsWmNiVFZhWWFOeUdFaXpvbFdLK3owSU50OTFXc1g1NUdpUUY3T2k2YWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIwMDkxCWZpbGU6TXVzZV8xLjUuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjQKYVVub2ZwRVJza0R2NHJleDRXKzJEUVhMYUk5OGZXRUJLTTlYRHdCOXcraXhEOG9oTTNQZ05qZnQyZW5kYVVkOSsxU3JyL3YxNkhvZjloZ1ZEemZnRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.4-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL2hXMzdsRmFjaVRyWEI1eXYzR2lwYjlOQWdVc0tYU0xWYWRab3FFNUY1TXhSRzlzMGErNE05Uk9kdCtPbFM0cWpvQXJvUm9EblAzYlFlVDhZMWMyRnNPbnRta2RtZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ2NDQyCWZpbGU6TXVzZV8xLjUuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjYKQ3hQMktPVmJuakRWbXV5Z1lybUxrOHhQSDhYbTVoN0FWRlFBdWtuNVJJaEltSTMvcTRFRXJPWW8wdmFvZDNId3M4UlJGWXNWTlllUnhCWlRCNzFSQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/moesalah15/muse-releases/main/updates/windows/Muse-1.5.6-setup.exe"
     }
   }
 }
